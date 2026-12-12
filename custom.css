@@ -1,0 +1,29 @@
+/* Additions for the updated portfolio. Loaded after main.css. */
+
+/* Metrics strip */
+.metrics { list-style: none; padding: 0; margin: 2em 0 1.5em 0; display: flex; flex-wrap: wrap; gap: 1.5em 2.5em; }
+.metrics li { padding: 0 0 0 0.9em; margin: 0; min-width: 10em; flex: 1 1 10em; border-left: 3px solid #49bf9d; }
+.metrics .num { display: block; font-size: 1.7em; line-height: 1.15; font-weight: 700; color: #ffffff; white-space: nowrap; }
+.metrics .what { display: block; font-size: 0.85em; line-height: 1.35; color: #b2b2b2; margin-top: 0.3em; }
+
+/* Experience */
+.job { margin: 0 0 1.75em 0; }
+.job-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 1em; }
+.job-head h3 { margin: 0; }
+.job-head .dates { color: #b2b2b2; font-size: 0.9em; white-space: nowrap; }
+.job .org { color: #b2b2b2; margin: 0.15em 0 0.6em 0; }
+.job ul { margin-bottom: 0; }
+
+/* Project group headings and tech line */
+.group-title { margin-top: 1.5em; }
+.stack { font-size: 0.85em; color: #b2b2b2; margin: -0.4em 0 0.8em 0; }
+
+/* Keep link actions tidy */
+.cta { margin-top: 1.5em; }
+
+/* Visible keyboard focus */
+a:focus-visible, .button:focus-visible { outline: 3px solid #49bf9d; outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+	* { transition: none !important; animation: none !important; }
+}

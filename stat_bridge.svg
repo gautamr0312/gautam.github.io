@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="PLC to fleet management bridge">
+<rect width="1200" height="800" fill="#263238"/>
+<text x="80" y="360" font-family="'Source Sans Pro', Helvetica, Arial, sans-serif" font-size="150" font-weight="700" fill="#49bf9d">PLC + FMS</text>
+<text x="84" y="470" font-family="'Source Sans Pro', Helvetica, Arial, sans-serif" font-size="48" fill="#ffffff">remote robot shutdown and startup</text>
+<text x="84" y="530" font-family="'Source Sans Pro', Helvetica, Arial, sans-serif" font-size="48" fill="#ffffff">without operator-caused errors</text>
+
+</svg>
